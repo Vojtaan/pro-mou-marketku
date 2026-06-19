@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", sans-serif;
+  --font-cursive: "Dancing Script", cursive;
+}
+
+@layer base {
+  body {
+    background: radial-gradient(circle at center, #25040f 0%, #0a0205 100%);
+    background-attachment: fixed;
+    color: #ffffff;
+    font-family: "Montserrat", sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    margin: 0;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+    text-shadow: 0 0 10px rgba(255, 50, 50, 0.5);
+  }
+  50% {
+    transform: scale(1.08);
+    text-shadow: 0 0 25px rgba(255, 50, 50, 0.8);
+  }
+}
+
+.animate-heartbeat {
+  animation: heartbeat 2s infinite ease-in-out;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+}
+
+/* Custom fade effects */
+.transition-bubble {
+  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+
